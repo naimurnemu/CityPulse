@@ -11,7 +11,7 @@ interface Route {
 const publicRoutes = [
   {
     path: "/",
-    component: <LandingPage />,
+    component: () => import("../pages/LandingPage/LandingPage"),
     exact: true,
   },
   {
