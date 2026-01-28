@@ -104,6 +104,7 @@ export const theme = createTheme({
       },
     },
   },
+  
 });
 
 // Add TypeScript support for the custom 'neutral' palette

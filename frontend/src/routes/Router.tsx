@@ -1,5 +1,7 @@
 import { createBrowserRouter } from "react-router-dom";
 import App from "../App";
+import LandingPage from "../pages/LandingPage/LandingPage";
+import LoginPage from "../pages/LoginPage/LoginPage";
 
 
 
@@ -10,8 +12,13 @@ const router = createBrowserRouter([
     children: [
       {
         path: "/",
-        element: <div></div>,
+        element: <LandingPage />,
       },
+
+      {
+        path: "/login",
+        element: <LoginPage />
+      }
       
     ],
   },
